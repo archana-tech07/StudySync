@@ -1,0 +1,90 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudySync - Student Productivity Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">
+            📚 StudySync
+        </div>
+
+        <button id="themeToggle">🌙</button>
+    </header>
+
+    <main>
+
+        <section class="welcome">
+            <h1>Welcome to StudySync 👋</h1>
+            <p>Organize your study life, stay focused and achieve your goals.</p>
+        </section>
+
+        <section class="stats">
+
+            <div class="stat-card">
+                <h3>📋 Total Tasks</h3>
+                <p id="totalTasks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>✅ Completed</h3>
+                <p id="completedTasks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>📊 Progress</h3>
+                <p id="progress">0%</p>
+            </div>
+
+        </section>
+
+        <section class="dashboard">
+
+            <div class="card">
+                <h2>📝 My Tasks</h2>
+
+                <div class="task-input">
+                    <input type="text" id="taskInput" placeholder="Enter a new task...">
+                    
+                </div>
+
+                <ul id="taskList"></ul>
+            </div>
+            <button onclick="addTask()">Add</button>
+            <div class="card">
+                <h2>⏱️ Study Timer</h2>
+
+                <div id="timer">25:00</div>
+
+                <div class="timer-buttons">
+                    <button onclick="startTimer()">Start</button>
+                    <button onclick="clearInterval(timer); timer = null;">Pause</button>
+                    <button onclick="timeLeft = 25 * 60; updateTimer();">Reset</button>
+                </div>
+            </div>
+            <div class="card">
+                <h2>📝 Quick Notes</h2>
+
+                <textarea id="notes" placeholder="Write your study notes here..."></textarea>
+            </div>
+
+        </section>
+
+    </main>
+
+    <footer>
+        <p>Made with ❤️ by Archana | StudySync</p>
+    </footer>
+
+    <script src="./script.js"></script>
+
+</body>
+</html>
+```
